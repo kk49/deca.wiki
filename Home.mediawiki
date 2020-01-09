@@ -1,6 +1,6 @@
 Welcome to the deca wiki!
 
-["Everything should be built top-down, except the first time." - Alan Perlis](http://www.cs.yale.edu/homes/perlis-alan/quotes.html)
+[http://www.cs.yale.edu/homes/perlis-alan/quotes.html "Everything should be built top-down, except the first time." - Alan Perlis]
 
 [[Getting Started]]
 
