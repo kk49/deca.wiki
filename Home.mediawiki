@@ -4,6 +4,8 @@ Welcome to the deca wiki!
 
 [[Getting Started]]
 
+[[Database Queries]]
+
 [[Database Schema]]
 
 [[Road Map]]
