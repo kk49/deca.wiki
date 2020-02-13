@@ -10,7 +10,7 @@ One program that has been tested is [DB Browser for SQLite ](https://sqlitebrows
 
 #### Find all files that have a string that contains the sub-string "flash"
 ```
-SELECT vpath FROM core_vnodes where uid IN 
+SELECT v_path FROM core_vnodes where uid IN 
     (SELECT src_node FROM core_hash_string_references WHERE hash_row_id IN 
         (SELECT rowid FROM core_hash_strings WHERE string LIKE "%flash%"))
 ```
