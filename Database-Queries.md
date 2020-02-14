@@ -6,13 +6,13 @@ One program that has been tested is [DB Browser for SQLite ](https://sqlitebrows
 ### Examples 
 
 #### Find all strings that deca found that contain the sub-string "flash"
-```SELECT string FROM core_hash_strings WHERE string LIKE "%flash%"```
+```SELECT string FROM core_strings WHERE string LIKE "%flash%"```
 
 #### Find all files that have a string that contains the sub-string "flash"
 ```
-SELECT v_path FROM core_vnodes where uid IN 
-    (SELECT src_node FROM core_hash_string_references WHERE hash_row_id IN 
-        (SELECT rowid FROM core_hash_strings WHERE string LIKE "%flash%"))
+SELECT v_path FROM core_nodes WHERE node_id IN 
+    (SELECT node_id_src FROM core_string_references WHERE string_rowid IN 
+        (SELECT rowid FROM core_strings WHERE string LIKE "%flash%"))
 ```
 
 
